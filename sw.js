@@ -1,5 +1,5 @@
 // Project Takeoff offline support. Change VERSION when you upload new files.
-const VERSION = 'takeoff-v2';
+const VERSION = 'takeoff-v3';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
